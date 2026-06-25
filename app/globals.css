@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400;700&family=Lora:ital,wght@0,400;1,400;1,600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --dark-red: #6B0F1A;
+  --deep-red: #4A0A12;
+  --crimson: #8B1A2A;
+  --rose-dark: #9B2335;
+  --gold: #C9A84C;
+  --gold-light: #E8C96A;
+  --parchment: #F2E8C9;
+  --parchment-dark: #D4C097;
+  --parchment-aged: #C8A96B;
+  --ink: #2C1A0E;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lora', serif;
+  background: var(--deep-red);
+  color: var(--parchment);
+  overflow-x: hidden;
+}
+
+.font-playfair { font-family: 'Playfair Display', serif; }
+.font-dancing { font-family: 'Dancing Script', cursive; }
+.font-lora { font-family: 'Lora', serif; }
